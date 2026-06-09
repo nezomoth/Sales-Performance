@@ -1,22 +1,26 @@
 # Sales Performance Dashboard
 
-## Project Overview
-This project analyzes sales performance and business KPIs using Power BI.
+## Business Problem
+Monitor sales performance across multiple regions and sales representatives to identify performance gaps and support management decisions.
 
-## Objectives
-- Monitor revenue trends
-- Analyze product performance
-- Track sales KPIs
-- Support business decision-making
+## Dashboard Features
+- Sales Tracking by Region
+- Sales Ranking
+- MOU Conversion Monitoring
+- Monthly Performance Tracking
+- Target Achievement Analysis
 
 ## Tools Used
-- Power BI
 - Excel
-- SQL
+- Google Sheets
+- Power Query
+- Power Pivot
+- DAX
+- Data Visualization
 
 ## Key Insights
-- Top-performing products generated 45% of total revenue
-- Q4 achieved the highest sales growth
-- Customer retention improved by 12%
+- Identified top-performing regions and sales representatives
+- Monitored sales pipeline from MOU to confirmed orders
+- Improved visibility of regional performance against targets
 
 ## Dashboard Preview
