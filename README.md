@@ -28,4 +28,4 @@ Monitor sales performance across multiple regions and sales representatives to i
 - Improved visibility of regional performance against targets
 
 ## Dashboard Preview
-<img width="2116" height="1192" alt="Screenshot 2026-06-09 094514" src="https://github.com/user-attachments/assets/07d8d18b-cd96-4669-8616-b92bc0d63681" />
+
