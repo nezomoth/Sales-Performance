@@ -10,13 +10,17 @@ Monitor sales performance across multiple regions and sales representatives to i
 - Monthly Performance Tracking
 - Target Achievement Analysis
 
-## Tools Used
-- Excel
+## Tools & Skills
+- Microsoft Excel
 - Google Sheets
 - Power Query
 - Power Pivot
 - DAX
+- Data Modeling
 - Data Visualization
+- KPI Reporting
+- Dashboard Development
+- Business Performance Analysis
 
 ## Key Insights
 - Identified top-performing regions and sales representatives
